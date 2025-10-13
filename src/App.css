@@ -1,0 +1,64 @@
+/* Main container for the entire page. */
+.app-container {
+  width: 100vw;
+  height: 100vh;
+  background-color: #000000;
+  overflow: hidden; /* Prevents scrollbars. */
+  position: relative; /* Establishes a positioning context for children. */
+}
+
+/* Container for the Orb background effect. */
+.orb-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0; /* Places it in the background layer. */
+}
+
+/* Container for the foreground content (button and links). */
+.content-container {
+  /* Uses Flexbox to center the content perfectly. */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  
+  /* Ensures it fills the container and sits on top of the orb. */
+  position: relative;
+  z-index: 1; /* Places it in the foreground layer. */
+  width: 100%;
+  height: 100%;
+
+  /* Sets the font style as seen in the image. */
+  font-family: 'Times New Roman', Times, serif;
+}
+
+/* Styling for the 'Learn more' button. */
+.learn-more-btn {
+  background-color: rgba(51, 51, 51, 0.9); /* Dark grey with slight transparency. */
+  color: #ffffff;
+  border: none;
+  border-radius: 50px; /* Creates the pill shape. */
+  padding: 14px 35px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-bottom: 25px; /* Space between button and links. */
+  font-family: 'Times New Roman', Times, serif;
+}
+
+/* Wrapper for the text links below the button. */
+.links-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Styling for the 'Contact' and 'Inquire' links. */
+.links-wrapper a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 18px;
+  margin: 6px 0; /* Adds vertical spacing between links. */
+}
